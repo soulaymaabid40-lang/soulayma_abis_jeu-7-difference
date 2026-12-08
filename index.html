@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jeu des 7 différences</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Titre du jeu -->
+    <header>
+        <h1>Jeu des 7 différences</h1>
+        <p>Trouvez les 7 différences entre les deux images !</p>
+    </header>
+
+    <!-- Informations du jeu -->
+    <section class="game-info">
+
+        <div class="info-box">
+            <p>Différences trouvées</p>
+            <span id="score">0</span> / 7
+        </div>
+
+        <div class="info-box">
+            <p>Temps</p>
+            <span id="timer">00:00</span>
+        </div>
+
+    </section>
+
+    <!-- Images du jeu -->
+    <main>
+
+        <div class="images">
+
+            <div class="image-container">
+                <h2>Image 1</h2>
+                <img src="assets/image-a.jpg" alt="Première image">
+            </div>
+
+            <div class="image-container">
+                <h2>Image 2</h2>
+                <img
+                    src="assets/image-b.jpg"
+                    alt="Deuxième image"
+                    id="imageB"
+                >
+            </div>
+
+        </div>
+
+        <!-- Message du jeu -->
+        <p id="message">
+            Cliquez sur les différences dans la deuxième image !
+        </p>
+
+        <!-- Bouton recommencer -->
+        <button id="restart">
+            Recommencer
+        </button>
+
+    </main>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
